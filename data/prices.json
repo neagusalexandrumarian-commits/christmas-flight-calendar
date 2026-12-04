@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T09:05:06.582204+00:00",
+  "updated_at": "2026-12-04T16:00:25.454396+00:00",
   "source": "Apify flight offers cheapest-date",
   "prices": {
     "Vienna|2026-12-24|2026-12-29|OTP": {
@@ -975,10 +975,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Stockholm|2026-12-24|2026-12-29|BBU": {
-      "price": 224.0,
+      "price": 183.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-22T15:17:21.111000+00:00",
+      "checked_at": "2026-12-04T15:57:45.910000+00:00",
       "origin": "BBU",
       "destination_airport": "ARN",
       "baggage": "UNKNOWN",
@@ -987,10 +987,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Stockholm|2026-12-19|2026-12-24|BBU": {
-      "price": 366.0,
+      "price": 255.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-22T15:17:21.111000+00:00",
+      "checked_at": "2026-12-04T15:57:45.910000+00:00",
       "origin": "BBU",
       "destination_airport": "ARN",
       "baggage": "UNKNOWN",
