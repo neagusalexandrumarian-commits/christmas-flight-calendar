@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T20:49:11.174129+00:00",
+  "updated_at": "2026-12-08T19:34:36.696359+00:00",
   "source": "Apify flight offers cheapest-date",
   "prices": {
     "Vienna|2026-12-24|2026-12-29|OTP": {
@@ -447,10 +447,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Vienna|2026-12-24|2026-12-30|OTP": {
-      "price": 85.0,
+      "price": 100.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:43:26.816000+00:00",
+      "checked_at": "2026-12-08T19:31:20.552000+00:00",
       "origin": "OTP",
       "destination_airport": "VIE",
       "baggage": "UNKNOWN",
@@ -459,10 +459,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Vienna|2026-12-23|2026-12-29|OTP": {
-      "price": 137.0,
+      "price": 77.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:43:26.816000+00:00",
+      "checked_at": "2026-12-08T19:31:20.552000+00:00",
       "origin": "OTP",
       "destination_airport": "VIE",
       "baggage": "UNKNOWN",
@@ -471,10 +471,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Vienna|2026-12-22|2026-12-28|OTP": {
-      "price": 103.0,
+      "price": 100.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:43:26.816000+00:00",
+      "checked_at": "2026-12-08T19:31:20.552000+00:00",
       "origin": "OTP",
       "destination_airport": "VIE",
       "baggage": "UNKNOWN",
@@ -483,10 +483,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Vienna|2026-12-20|2026-12-26|OTP": {
-      "price": 138.0,
+      "price": 183.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:43:26.816000+00:00",
+      "checked_at": "2026-12-08T19:31:20.552000+00:00",
       "origin": "OTP",
       "destination_airport": "VIE",
       "baggage": "UNKNOWN",
@@ -495,10 +495,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Vienna|2026-12-21|2026-12-27|OTP": {
-      "price": 151.0,
+      "price": 196.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:43:26.816000+00:00",
+      "checked_at": "2026-12-08T19:31:20.552000+00:00",
       "origin": "OTP",
       "destination_airport": "VIE",
       "baggage": "UNKNOWN",
@@ -507,10 +507,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Vienna|2026-12-19|2026-12-25|OTP": {
-      "price": 182.0,
+      "price": 238.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:43:26.816000+00:00",
+      "checked_at": "2026-12-08T19:31:20.552000+00:00",
       "origin": "OTP",
       "destination_airport": "VIE",
       "baggage": "UNKNOWN",
@@ -519,10 +519,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Vienna|2026-12-18|2026-12-24|OTP": {
-      "price": 204.0,
+      "price": 261.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:43:26.816000+00:00",
+      "checked_at": "2026-12-08T19:31:20.552000+00:00",
       "origin": "OTP",
       "destination_airport": "VIE",
       "baggage": "UNKNOWN",
@@ -531,10 +531,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Prague|2026-12-21|2026-12-27|OTP": {
-      "price": 147.0,
+      "price": 127.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:44:08.795000+00:00",
+      "checked_at": "2026-12-08T19:32:41.783000+00:00",
       "origin": "OTP",
       "destination_airport": "PRG",
       "baggage": "UNKNOWN",
@@ -543,10 +543,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Prague|2026-12-22|2026-12-28|OTP": {
-      "price": 201.0,
+      "price": 157.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:44:08.795000+00:00",
+      "checked_at": "2026-12-08T19:32:41.783000+00:00",
       "origin": "OTP",
       "destination_airport": "PRG",
       "baggage": "UNKNOWN",
@@ -555,10 +555,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Prague|2026-12-24|2026-12-30|OTP": {
-      "price": 170.0,
+      "price": 180.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:44:08.795000+00:00",
+      "checked_at": "2026-12-08T19:32:41.783000+00:00",
       "origin": "OTP",
       "destination_airport": "PRG",
       "baggage": "UNKNOWN",
@@ -570,7 +570,7 @@
       "price": 221.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:44:32.080000+00:00",
+      "checked_at": "2026-12-08T19:33:46.309000+00:00",
       "origin": "OTP",
       "destination_airport": "BSL",
       "baggage": "UNKNOWN",
@@ -579,10 +579,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Strasbourg|2026-12-22|2026-12-28|OTP": {
-      "price": 204.0,
+      "price": 213.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:44:32.080000+00:00",
+      "checked_at": "2026-12-08T19:33:46.309000+00:00",
       "origin": "OTP",
       "destination_airport": "BSL",
       "baggage": "UNKNOWN",
@@ -591,10 +591,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Strasbourg|2026-12-21|2026-12-27|OTP": {
-      "price": 204.0,
+      "price": 209.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:44:32.080000+00:00",
+      "checked_at": "2026-12-08T19:33:46.309000+00:00",
       "origin": "OTP",
       "destination_airport": "BSL",
       "baggage": "UNKNOWN",
@@ -603,10 +603,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Strasbourg|2026-12-24|2026-12-30|OTP": {
-      "price": 214.0,
+      "price": 189.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:44:32.080000+00:00",
+      "checked_at": "2026-12-08T19:33:46.309000+00:00",
       "origin": "OTP",
       "destination_airport": "BSL",
       "baggage": "UNKNOWN",
@@ -615,10 +615,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Strasbourg|2026-12-18|2026-12-24|OTP": {
-      "price": 311.0,
+      "price": 335.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:44:32.080000+00:00",
+      "checked_at": "2026-12-08T19:33:46.309000+00:00",
       "origin": "OTP",
       "destination_airport": "BSL",
       "baggage": "UNKNOWN",
@@ -627,10 +627,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Strasbourg|2026-12-23|2026-12-29|OTP": {
-      "price": 214.0,
+      "price": 189.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:44:32.080000+00:00",
+      "checked_at": "2026-12-08T19:33:46.309000+00:00",
       "origin": "OTP",
       "destination_airport": "BSL",
       "baggage": "UNKNOWN",
@@ -639,10 +639,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Strasbourg|2026-12-19|2026-12-25|OTP": {
-      "price": 274.0,
+      "price": 251.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:44:32.080000+00:00",
+      "checked_at": "2026-12-08T19:33:46.309000+00:00",
       "origin": "OTP",
       "destination_airport": "BSL",
       "baggage": "UNKNOWN",
@@ -654,7 +654,7 @@
       "price": 221.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:44:32.080000+00:00",
+      "checked_at": "2026-12-08T19:33:46.309000+00:00",
       "origin": "OTP",
       "destination_airport": "BSL",
       "baggage": "UNKNOWN",
@@ -663,10 +663,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Colmar|2026-12-22|2026-12-28|OTP": {
-      "price": 204.0,
+      "price": 213.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:44:32.080000+00:00",
+      "checked_at": "2026-12-08T19:33:46.309000+00:00",
       "origin": "OTP",
       "destination_airport": "BSL",
       "baggage": "UNKNOWN",
@@ -675,10 +675,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Colmar|2026-12-21|2026-12-27|OTP": {
-      "price": 204.0,
+      "price": 209.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:44:32.080000+00:00",
+      "checked_at": "2026-12-08T19:33:46.309000+00:00",
       "origin": "OTP",
       "destination_airport": "BSL",
       "baggage": "UNKNOWN",
@@ -687,10 +687,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Colmar|2026-12-24|2026-12-30|OTP": {
-      "price": 214.0,
+      "price": 189.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:44:32.080000+00:00",
+      "checked_at": "2026-12-08T19:33:46.309000+00:00",
       "origin": "OTP",
       "destination_airport": "BSL",
       "baggage": "UNKNOWN",
@@ -699,10 +699,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Colmar|2026-12-18|2026-12-24|OTP": {
-      "price": 311.0,
+      "price": 335.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:44:32.080000+00:00",
+      "checked_at": "2026-12-08T19:33:46.309000+00:00",
       "origin": "OTP",
       "destination_airport": "BSL",
       "baggage": "UNKNOWN",
@@ -711,10 +711,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Colmar|2026-12-23|2026-12-29|OTP": {
-      "price": 214.0,
+      "price": 189.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:44:32.080000+00:00",
+      "checked_at": "2026-12-08T19:33:46.309000+00:00",
       "origin": "OTP",
       "destination_airport": "BSL",
       "baggage": "UNKNOWN",
@@ -723,10 +723,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Colmar|2026-12-19|2026-12-25|OTP": {
-      "price": 274.0,
+      "price": 251.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:44:32.080000+00:00",
+      "checked_at": "2026-12-08T19:33:46.309000+00:00",
       "origin": "OTP",
       "destination_airport": "BSL",
       "baggage": "UNKNOWN",
@@ -735,10 +735,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Copenhagen|2026-12-24|2026-12-30|OTP": {
-      "price": 167.0,
+      "price": 142.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:44:56.296000+00:00",
+      "checked_at": "2026-12-08T19:34:30.554000+00:00",
       "origin": "OTP",
       "destination_airport": "CPH",
       "baggage": "UNKNOWN",
@@ -747,10 +747,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Copenhagen|2026-12-20|2026-12-26|OTP": {
-      "price": 167.0,
+      "price": 183.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:44:56.296000+00:00",
+      "checked_at": "2026-12-08T19:34:30.554000+00:00",
       "origin": "OTP",
       "destination_airport": "CPH",
       "baggage": "UNKNOWN",
@@ -759,10 +759,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Copenhagen|2026-12-21|2026-12-27|OTP": {
-      "price": 156.0,
+      "price": 183.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:44:56.296000+00:00",
+      "checked_at": "2026-12-08T19:34:30.554000+00:00",
       "origin": "OTP",
       "destination_airport": "CPH",
       "baggage": "UNKNOWN",
@@ -774,7 +774,7 @@
       "price": 187.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:44:56.296000+00:00",
+      "checked_at": "2026-12-08T19:34:30.554000+00:00",
       "origin": "OTP",
       "destination_airport": "CPH",
       "baggage": "UNKNOWN",
@@ -783,10 +783,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Copenhagen|2026-12-23|2026-12-29|OTP": {
-      "price": 199.0,
+      "price": 163.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:44:56.296000+00:00",
+      "checked_at": "2026-12-08T19:34:30.554000+00:00",
       "origin": "OTP",
       "destination_airport": "CPH",
       "baggage": "UNKNOWN",
@@ -795,10 +795,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Copenhagen|2026-12-22|2026-12-28|OTP": {
-      "price": 167.0,
+      "price": 148.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:44:56.296000+00:00",
+      "checked_at": "2026-12-08T19:34:30.554000+00:00",
       "origin": "OTP",
       "destination_airport": "CPH",
       "baggage": "UNKNOWN",
@@ -807,10 +807,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Copenhagen|2026-12-18|2026-12-24|OTP": {
-      "price": 262.0,
+      "price": 258.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:44:56.296000+00:00",
+      "checked_at": "2026-12-08T19:34:30.554000+00:00",
       "origin": "OTP",
       "destination_airport": "CPH",
       "baggage": "UNKNOWN",
@@ -1491,10 +1491,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Prague|2026-12-18|2026-12-24|OTP": {
-      "price": 202.0,
+      "price": 164.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:44:08.795000+00:00",
+      "checked_at": "2026-12-08T19:32:41.783000+00:00",
       "origin": "OTP",
       "destination_airport": "PRG",
       "baggage": "UNKNOWN",
@@ -1503,10 +1503,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Prague|2026-12-23|2026-12-29|OTP": {
-      "price": 171.0,
+      "price": 147.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-26T17:44:08.795000+00:00",
+      "checked_at": "2026-12-08T19:32:41.783000+00:00",
       "origin": "OTP",
       "destination_airport": "PRG",
       "baggage": "UNKNOWN",
