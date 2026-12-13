@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T23:05:28.980855+00:00",
+  "updated_at": "2026-12-13T22:55:49.346923+00:00",
   "source": "Apify flight offers cheapest-date",
   "prices": {
     "Vienna|2026-12-24|2026-12-29|OTP": {
@@ -867,10 +867,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Nuremberg|2026-12-25|2026-12-30|OTP": {
-      "price": 110.0,
+      "price": 137.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-19T16:37:41.567000+00:00",
+      "checked_at": "2026-12-13T22:54:20.179000+00:00",
       "origin": "OTP",
       "destination_airport": "NUE",
       "baggage": "UNKNOWN",
@@ -879,10 +879,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Nuremberg|2026-12-21|2026-12-26|OTP": {
-      "price": 146.0,
+      "price": 163.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-19T16:37:41.567000+00:00",
+      "checked_at": "2026-12-13T22:54:20.179000+00:00",
       "origin": "OTP",
       "destination_airport": "NUE",
       "baggage": "UNKNOWN",
@@ -891,10 +891,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Nuremberg|2026-12-20|2026-12-25|OTP": {
-      "price": 168.0,
+      "price": 174.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-19T16:37:41.567000+00:00",
+      "checked_at": "2026-12-13T22:54:20.179000+00:00",
       "origin": "OTP",
       "destination_airport": "NUE",
       "baggage": "UNKNOWN",
@@ -903,10 +903,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Nuremberg|2026-12-23|2026-12-28|OTP": {
-      "price": 189.0,
+      "price": 146.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-19T16:37:41.567000+00:00",
+      "checked_at": "2026-12-13T22:54:20.179000+00:00",
       "origin": "OTP",
       "destination_airport": "NUE",
       "baggage": "UNKNOWN",
@@ -915,10 +915,10 @@
       "note": "Indicative base round-trip fare. Nonstop requested; cabin suitcase and nonstop status need booking-site verification."
     },
     "Nuremberg|2026-12-18|2026-12-23|OTP": {
-      "price": 293.0,
+      "price": 313.0,
       "currency": "EUR",
       "source": "Apify / Google Flights-derived",
-      "checked_at": "2026-11-19T16:37:41.567000+00:00",
+      "checked_at": "2026-12-13T22:54:20.179000+00:00",
       "origin": "OTP",
       "destination_airport": "NUE",
       "baggage": "UNKNOWN",
